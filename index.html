@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Narayanganj | নারায়ণগঞ্জের সংবাদ সারথি</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Custom JS -->
+    <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+
+    <!-- Back To Top -->
+    <button class="scrollup" id="scrollTop" type="button">
+        <i class="fa fa-chevron-up"></i>
+    </button>
+
+    <!-- Header Section -->
+    <header class="bg-white py-3 border-bottom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center text-md-start">
+                    <a href="index.html">
+                        <img src="https://www.newsnarayanganj24.com/media/common/newsnarayanganj24.jpg" alt="Logo" class="img-fluid logo">
+                    </a>
+                </div>
+                <div class="col-md-8 d-none d-md-block text-end">
+                    <div class="header-ad">
+                        <img src="https://www.newsnarayanganj24.com/media/common/bongosoft.gif" alt="Ad" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Date Row -->
+    <div class="date-search-row bg-light py-2 border-bottom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-9 d-none d-md-block">
+                    <span class="text-muted small">
+                        <i class="fa fa-map-marker me-1 text-success"></i> ঢাকা 
+                        <i class="fa fa-calendar ms-3 me-1 text-success"></i> <span id="todayDate">শুক্রবার, ২৪ এপ্রিল, ২০২৬</span>
+                    </span>
+                </div>
+                <div class="col-md-3 text-end">
+                    <form action="search.html" method="get">
+                        <div class="input-group input-group-sm">
+                            <input type="text" name="q" class="form-control border-success" placeholder="অনুসন্ধান করুন...">
+                            <button class="btn btn-success" type="submit"><i class="fa fa-search"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html"><i class="fa fa-home"></i></a></li>
+                    <li class="nav-item"><a class="nav-link" href="politics.html">রাজনীতি</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">মহানগর</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">শহরের বাইরে</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">সংগঠন</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">খেলাধুলা</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">অর্থনীতি</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">স্বাস্থ্য</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">শিক্ষাঙ্গন</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">ফিচার</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">আইন আদালত</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">ধর্ম</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breaking News Ticker -->
+    <div class="breaking-news bg-white border-bottom py-2">
+        <div class="container d-flex align-items-center">
+            <span class="badge bg-danger me-3 rounded-0">শিরোনাম:</span>
+            <marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();" class="small fw-bold">
+                আওয়ামী লীগ নেতা সাবেক কাউন্সিলর সিরাজ মন্ডল গ্রেপ্তার | সিদ্ধিরগঞ্জে পরীক্ষা কেন্দ্রের সামনে বিএনপির হাতাহাতি | শামীম ওসমানসহ ১২ আসামির বিরুদ্ধে অভিযোগ গঠনের আদেশ | সোনারগাঁয়ে শিক্ষককে অব্যাহতি
+            </marquee>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container my-4">
+        <div class="row">
+            <!-- News Column -->
+            <div class="col-lg-9">
+                <!-- Lead News Section -->
+                <div class="row mb-5">
+                    <div class="col-md-8">
+                        <div class="card lead-card mb-3 border-0 shadow-sm rounded-0">
+                            <a href="details.html" class="text-decoration-none text-dark">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/10-20260423163705.jpg" class="card-img-top rounded-0" alt="">
+                                <div class="card-body">
+                                    <h1 class="h3 fw-bold">আওয়ামী লীগ নেতা সাবেক কাউন্সিলর সিরাজ মন্ডল গ্রেপ্তার</h1>
+                                    <p class="text-muted small">নারায়ণগঞ্জ জেলা বঙ্গবন্ধু ফাউন্ডেশনের সভাপতি সিরাজুল ইসলাম মন্ডলকে গ্রেপ্তার করা হয়েছে। সিদ্ধিরগঞ্জ থানার ভারপ্রাপ্ত কর্মকর্তা বিষয়টি নিশ্চিত করেছেন।</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="category-news-list">
+                            <div class="border-bottom pb-2 mb-3">
+                                <a href="details.html" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423151415.jpg" width="85" height="60" class="me-2 rounded shadow-sm object-fit-cover" alt="">
+                                    <h2 class="h6 fw-bold mb-0 small">ধর্ষণের বিচার চাওয়ায় কাটা হলো চুল</h2>
+                                </a>
+                            </div>
+                            <div class="border-bottom pb-2 mb-3">
+                                <a href="details.html" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423125831.jpg" width="85" height="60" class="me-2 rounded shadow-sm object-fit-cover" alt="">
+                                    <h2 class="h6 fw-bold mb-0 small">সিদ্ধিরগঞ্জে পরীক্ষা কেন্দ্রের সামনে হাতাহাতি</h2>
+                                </a>
+                            </div>
+                            <div class="pb-2">
+                                <a href="details.html" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423115952.jpg" width="85" height="60" class="me-2 rounded shadow-sm object-fit-cover" alt="">
+                                    <h2 class="h6 fw-bold mb-0 small">শামীম ওসমানসহ ১২ আসামির বিরুদ্ধে আদেশ</h2>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section: Politics -->
+                <div class="category-box mb-5">
+                    <div class="section-header border-bottom border-success border-3 mb-3">
+                        <h2 class="h5 mb-0 bg-success text-white px-3 py-1 d-inline-block">রাজনীতি</h2>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-7 mb-3">
+                            <div class="card border-0 shadow-sm h-100 rounded-0">
+                                <a href="details.html" class="text-decoration-none text-dark">
+                                    <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/10-20260422132955.jpg" class="card-img-top rounded-0" alt="">
+                                    <div class="p-3">
+                                        <h4 class="h5 fw-bold">এনসিপির রাজনৈতিক পর্ষদে এমপি আল আমিন</h4>
+                                        <p class="small text-muted mb-0">জাতীয় নাগরিক পার্টির (এনসিপি) রাজনৈতিক পর্ষদে স্থান পেয়েছেন আবদুল্লাহ আল আমিন...</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <ul class="feature-news-ul list-unstyled">
+                                <li><a href="details.html" class="text-decoration-none"><div class="feature-news-single py-2 border-bottom">
+                                    <div class="feature-news-left"><img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260422131918.jpg" width="70" class="rounded" alt=""></div>
+                                    <div class="feature-news-right ms-2"><h3 class="h6 fw-bold mb-0 text-dark">বিএনপির-জামায়াত-এনসিপির মারামারি</h3></div>
+                                </div></a></li>
+                                <li><a href="details.html" class="text-decoration-none"><div class="feature-news-single py-2 border-bottom">
+                                    <div class="feature-news-left"><img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/Image-20260421131318.jpg" width="70" class="rounded" alt=""></div>
+                                    <div class="feature-news-right ms-2"><h3 class="h6 fw-bold mb-0 text-dark">পরীক্ষার্থীদের কাছে জাকির খানের পানি বিতরণ</h3></div>
+                                </div></a></li>
+                                <li><a href="details.html" class="text-decoration-none"><div class="feature-news-single py-2 border-bottom">
+                                    <div class="feature-news-left"><img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/00004-20260419111601.jpg" width="70" class="rounded" alt=""></div>
+                                    <div class="feature-news-right ms-2"><h3 class="h6 fw-bold mb-0 text-dark">তিন এমপি প্রার্থীর টাকা লেনদেন</h3></div>
+                                </div></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Triple Grid 1 -->
+                <div class="row mb-5">
+                    <div class="col-md-4 mb-4">
+                        <div class="section-header border-bottom border-success border-3 mb-3">
+                            <h2 class="h6 mb-0 bg-success text-white px-3 py-1 d-inline-block">মহানগর</h2>
+                        </div>
+                        <div class="card border-0 mb-3 shadow-sm rounded-0">
+                            <a href="details.html" class="text-decoration-none text-dark">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423160719.jpg" class="card-img-top rounded-0" alt="">
+                                <h6 class="fw-bold mt-2 px-2 pb-2">গালর্স স্কুলের সভাপতি হলেন টিপু</h6>
+                            </a>
+                        </div>
+                        <ul class="list-unstyled small">
+                            <li class="border-bottom pb-1 mb-1"><a href="details.html" class="text-dark text-decoration-none"><i class="fa fa-angle-right me-1 text-success"></i> চাঁদাবাজ অঞ্জন-ইকবালের গ্রেপ্তার চাই</a></li>
+                            <li><a href="details.html" class="text-dark text-decoration-none"><i class="fa fa-angle-right me-1 text-success"></i> বিব্রত গণসংহতি আন্দোলন</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="section-header border-bottom border-success border-3 mb-3">
+                            <h2 class="h6 mb-0 bg-success text-white px-3 py-1 d-inline-block">শহরের বাইরে</h2>
+                        </div>
+                        <div class="card border-0 mb-3 shadow-sm rounded-0">
+                            <a href="details.html" class="text-decoration-none text-dark">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423151924.jpg" class="card-img-top rounded-0" alt="">
+                                <h6 class="fw-bold mt-2 px-2 pb-2">হাম রুবেলা ঠেকাতে সচেতন হতে হবে</h6>
+                            </a>
+                        </div>
+                        <ul class="list-unstyled small">
+                            <li class="border-bottom pb-1 mb-1"><a href="details.html" class="text-dark text-decoration-none"><i class="fa fa-angle-right me-1 text-success"></i> ফতুল্লায় নিখোঁজ ২ শিশু ফিরল</a></li>
+                            <li><a href="details.html" class="text-dark text-decoration-none"><i class="fa fa-angle-right me-1 text-success"></i> বিদ্যুৎস্পৃষ্টে পাপ্পুর মৃত্যু</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="section-header border-bottom border-success border-3 mb-3">
+                            <h2 class="h6 mb-0 bg-success text-white px-3 py-1 d-inline-block">সংগঠন</h2>
+                        </div>
+                        <div class="card border-0 mb-3 shadow-sm rounded-0">
+                            <a href="details.html" class="text-decoration-none text-dark">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423144040.jpg" class="card-img-top rounded-0" alt="">
+                                <h6 class="fw-bold mt-2 px-2 pb-2">কন্টেইনার পোর্ট বন্ধের দাবি</h6>
+                            </a>
+                        </div>
+                        <ul class="list-unstyled small">
+                            <li class="border-bottom pb-1 mb-1"><a href="details.html" class="text-dark text-decoration-none"><i class="fa fa-angle-right me-1 text-success"></i> আব্দুর রহিমের জন্মদিন পালন</a></li>
+                            <li><a href="details.html" class="text-dark text-decoration-none"><i class="fa fa-angle-right me-1 text-success"></i> বেকা জেলা ইউনিট পরিদর্শন</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Ad Strip -->
+                <div class="ad-box mb-5 text-center py-2 border">
+                    <img src="https://www.newsnarayanganj24.com/media/common/bongosoft.gif" alt="Ad" class="img-fluid">
+                </div>
+
+                <!-- Section: Economy -->
+                <div class="category-box mb-5">
+                    <div class="section-header border-bottom border-success border-3 mb-3">
+                        <h2 class="h5 mb-0 bg-success text-white px-3 py-1 d-inline-block">অর্থনীতি</h2>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-7 mb-3">
+                            <div class="card border-0 shadow-sm h-100 rounded-0">
+                                <a href="details.html" class="text-decoration-none text-dark">
+                                    <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260422151126.jpg" class="card-img-top rounded-0" alt="">
+                                    <div class="p-3">
+                                        <h4 class="h5 fw-bold">জ্বালানী তেল সরবরাহ বাড়লেও রেশনিং বাতিল দাবি</h4>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <ul class="feature-news-ul list-unstyled">
+                                <li><a href="details.html" class="text-decoration-none"><div class="feature-news-single py-2 border-bottom">
+                                    <div class="feature-news-left"><img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/16-20260416161057.jpg" width="70" class="rounded" alt=""></div>
+                                    <div class="feature-news-right ms-2"><h3 class="h6 fw-bold mb-0 text-dark">ডিপো থেকে তেল সরবরাহ কমেছে</h3></div>
+                                </div></a></li>
+                                <li><a href="details.html" class="text-decoration-none"><div class="feature-news-single py-2">
+                                    <div class="feature-news-left"><img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/16-20260415153818.jpg" width="70" class="rounded" alt=""></div>
+                                    <div class="feature-news-right ms-2"><h3 class="h6 fw-bold mb-0 text-dark">কোস্ট গার্ডের অভিযানে চিংড়ি রেণু জব্দ</h3></div>
+                                </div></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section: Exclusive -->
+                <div class="category-box mb-5">
+                    <div class="section-header border-bottom border-success border-3 mb-3">
+                        <h2 class="h5 mb-0 bg-success text-white px-3 py-1 d-inline-block">এক্সক্লুসিভ</h2>
+                    </div>
+                    <div class="row row-cols-2 row-cols-md-4 g-3">
+                        <div class="col">
+                            <a href="details.html" class="text-decoration-none text-dark"><div class="card border-0 shadow-sm h-100 rounded-0">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/16-20260408162337.jpg" class="card-img-top rounded-0" alt="">
+                                <h6 class="small fw-bold p-2 mb-0">নারায়ণগঞ্জে পানির সঙ্কট বাড়ছে</h6>
+                            </div></a>
+                        </div>
+                        <div class="col">
+                            <a href="details.html" class="text-decoration-none text-dark"><div class="card border-0 shadow-sm h-100 rounded-0">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20251023162124.jpg" class="card-img-top rounded-0" alt="">
+                                <h6 class="small fw-bold p-2 mb-0">জীবন ভিক্ষা চেয়েও রক্ষা হয়নি</h6>
+                            </div></a>
+                        </div>
+                        <div class="col">
+                            <a href="details.html" class="text-decoration-none text-dark"><div class="card border-0 shadow-sm h-100 rounded-0">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/16-20251021153819.jpg" class="card-img-top rounded-0" alt="">
+                                <h6 class="small fw-bold p-2 mb-0">মেট্টোরেল নিয়ে উপদেষ্টার সাক্ষাৎ</h6>
+                            </div></a>
+                        </div>
+                        <div class="col">
+                            <a href="details.html" class="text-decoration-none text-dark"><div class="card border-0 shadow-sm h-100 rounded-0">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/Image-20250517091153.jpg" class="card-img-top rounded-0" alt="">
+                                <h6 class="small fw-bold p-2 mb-0">নারায়ণগঞ্জ ক্লাবে হামলা</h6>
+                            </div></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section: Opinion -->
+                <div class="category-box mb-5">
+                    <div class="section-header border-bottom border-success border-3 mb-3">
+                        <h2 class="h5 mb-0 bg-success text-white px-3 py-1 d-inline-block">মন্তব্য</h2>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <a href="details.html" class="text-decoration-none text-dark d-flex align-items-center bg-white p-3 border shadow-sm">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/rabbi-20241115164228.jpg" width="80" class="rounded-circle me-3" alt="">
+                                <h6 class="fw-bold mb-0">গণপরিবহনে অরাজকতার শেষ কবে</h6>
+                            </a>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <a href="details.html" class="text-decoration-none text-dark d-flex align-items-center bg-white p-3 border shadow-sm">
+                                <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/newsnarayanganj8-20241009163739.jpg" width="80" class="rounded-circle me-3" alt="">
+                                <h6 class="fw-bold mb-0">অসহনীয় যানজট নিয়ে এটিএম কামালের মতামত</h6>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-lg-3">
+                <div class="sidebar-tabs border rounded p-3 mb-4 bg-white shadow-sm">
+                    <ul class="nav nav-pills mb-3 nav-justified" id="newsTabs" role="tablist">
+                        <li class="nav-item">
+                            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#latest">সর্বশেষ</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="latest">
+                            <ul class="list-unstyled small mb-0">
+                                <li class="mb-3 border-bottom pb-2">
+                                    <a href="details.html" class="text-decoration-none text-dark d-flex">
+                                        <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423162045.jpg" width="60" class="me-2 rounded" alt="">
+                                        <span class="fw-bold">ফ্রেশ সল্ট সিলিন্ডার বিস্ফোরণ</span>
+                                    </a>
+                                </li>
+                                <li class="mb-3 border-bottom pb-2">
+                                    <a href="details.html" class="text-decoration-none text-dark d-flex">
+                                        <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423160719.jpg" width="60" class="me-2 rounded" alt="">
+                                        <span class="fw-bold">গালর্স স্কুলের সভাপতি হলেন টিপু</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="details.html" class="text-decoration-none text-dark d-flex">
+                                        <img src="https://www.newsnarayanganj24.com/media/imgAll/2022July/SM/10-20260423153852.jpg" width="60" class="me-2 rounded" alt="">
+                                        <span class="fw-bold">জাতীয় পুষ্টি সপ্তাহের উদ্বোধন</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ad-box border py-4 text-center bg-white text-muted small mb-4 shadow-sm">বিজ্ঞাপন</div>
+                <div class="ad-box mb-4 shadow-sm">
+                    <img src="https://www.newsnarayanganj24.com/media/common/pop-up-banner-2025.jpg" alt="" class="img-fluid rounded shadow-sm">
+                </div>
+                <div class="ad-box border py-4 text-center bg-white text-muted small shadow-sm">Space for Advertisement</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-middle py-5">
+            <div class="container text-white">
+                <div class="row">
+                    <div class="col-lg-8 col-md-12 mb-4">
+                        <div class="footer-details">
+                            <h3 class="h5 mb-3">সম্পাদক : <a href="#" class="text-white text-decoration-none fw-bold">শাহজাহান শামীম</a></h3>
+                            <p class="small mb-1"><i class="fa fa-map-marker me-2 text-warning"></i> ১৯৩ প্রেসিডেন্ট রোড, সিরাজ ম্যানশন, চাষাড়া, নারায়ণগঞ্জ।</p>
+                            <p class="small mb-3"><i class="fa fa-envelope me-2 text-warning"></i> newsnarayanganj@gmail.com</p>
+                            <div class="social-links mt-4">
+                                <a target="_blank" rel="noopener noreferrer" href="https://web.facebook.com/newsnarayanganjdotcom" class="text-white me-2 border p-1 rounded-circle d-inline-flex align-items-center justify-content-center" style="width:30px; height:30px;"><i class="fab fa-facebook-f small"></i></a>
+                                <a href="#" class="text-white me-2 border p-1 rounded-circle d-inline-flex align-items-center justify-content-center" style="width:30px; height:30px;"><i class="fab fa-twitter small"></i></a>
+                                <a href="#" class="text-white me-2 border p-1 rounded-circle d-inline-flex align-items-center justify-content-center" style="width:30px; height:30px;"><i class="fab fa-google-plus-g small"></i></a>
+                                <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@newsnarayanganj" class="text-white border p-1 rounded-circle d-inline-flex align-items-center justify-content-center" style="width:30px; height:30px;"><i class="fab fa-youtube small"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-12 text-lg-end">
+                        <ul class="list-unstyled footer-menu">
+                            <li class="mb-2"><a href="terms.html" class="text-white text-decoration-none border p-1 px-3 d-inline-block small rounded-pill">ব্যবহার বিধি</a></li>
+                            <li class="mb-2"><a href="privacy.html" class="text-white text-decoration-none border p-1 px-3 d-inline-block small rounded-pill">গোপনীয়তা নীতি</a></li>
+                            <li><a href="contact.html" class="text-white text-decoration-none border p-1 px-3 d-inline-block small rounded-pill">যোগাযোগ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom py-3 border-top border-secondary text-white text-center">
+            <p class="small mb-0">© ২০২৬ সর্বস্বত্ব সংরক্ষিত , দ্যা নিউজ নারায়ণগঞ্জ ডটকম ।</p>
+            <p class="small mb-0 mt-1 opacity-75">Design & Developed by <a href="http://www.bongosoftbd.com/" target="_blank" class="text-white text-decoration-none fw-bold">Bongosoft Ltd.</a></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
